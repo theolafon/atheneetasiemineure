@@ -1,0 +1,9 @@
+﻿"Person H-ID","Person Record Title","Family name","Birth date","Birth date (temporal)","Relationship type INTERNAL USE ONLY","Given name(s)","Alternate name(s) / title(s)",Gender,"Short description","Representative picture","Representative picture ID","Representative picture Name","Representative picture Path",#place,Honorific,"Person type","Person role","Country of birth","Death date","Death date (temporal)","Country of death","Cause of death","Unique public identifier","Contact details or URL","Email address","Language spoken",URL(s)
+24,Aristote,Aristote,,,Mentions,,Aristote,Masculin,"Constitutions des Athéniens",,,,,,,,Philosophe,Chalcidie,,,,,,,,,
+25,Démosthène,Démosthène,,,,,Démosthène,Masculin,Harangues,,,,,,,,"Homme d'Etat",Athènes,,,,,,,,,
+26,"Diodore de Sicile","Diodore de Sicile",,,,,"Diodore de Sicile",Masculin,"Bibliothèque hstorique",,,,,,,,Historien,Sicile,,,,,,,,,
+27,Arrien,Arrien,,,,,Arrien,Masculin,"L'Anabase d'Alexandre le Grand et l'Inde",,,,,,,,Ecrivain,Bithynie,,,,,,,,,
+28,Quinte-Curce,Quinte-Curce,,,,,Quinte-Curce,Masculin,"Histoire d'Alexandre le Grand",,,,,,,,Historien,Romain,,,,,,,,,
+29,Plutarque,Plutarque,,,,,Plutarque,Masculin,Vies,,,,,,,,"Philosophe et biographe",Chéronée,,,,,,,,,
+30,Polybe,Polybe,,,,,Polybe,Masculin,Histoires,,,,,,,,"Homme d'Etat et historien",Mégalopolis,,,,,,,,,
+31,Thucydide,Thucydide,,,,,Thucydide,Masculin,"La guerre du Péloponnèse",,,,,,,,"Historien et homme politique",Athénien,,,,,,,,,
