@@ -1,0 +1,10 @@
+﻿"Place H-ID","Place name","Place type",Country,"Location (mappable)","Locational certainty","GeoNames ID","Representative image (thumbnail)","Representative image (thumbnail) ID","Representative image (thumbnail) Name","Representative image (thumbnail) Path","Short description","Extended description","Related file(s) or URLs","Related file(s) or URLs ID","Related file(s) or URLs Name","Related file(s) or URLs Path","Locality name","Additional (equivalent) names","City, town or suburb","ADM1 / ADM2 (region, state, county)","France - Région (ADM1)","France - département (ADM2)","Date of name record","Date of name record (temporal)","Start date for named place","Start date for named place (temporal)","End date for named place","End date for named place (temporal)"
+15,Athènes,Administrative,Greece,"POINT(23.7173567 37.9666354)",,,,,,,,"Démocratie et oligarchique",,,,,Attique,,,,,,,,,,,
+16,Samos,,,"POINT(26.8339562 37.7503109)",,,,,,,,Démocratie,,,,,"Asie Mineure|Samos|mer Egée",,,,,,,,,,,
+17,Chios,,,"POINT(26.0201394 38.4020855)",,,,,,,,Démocratie,,,,,"Asie Mineure|Chios|mer Egée",,,,,,,,,,,
+18,Ténédos,,,"POINT(26.022165 39.817407)",,,,,,,,,,,,,"Asie Mineure|Ténédos|mer Egée",,,,,,,,,,,
+19,Mytilène,,,"POINT(26.5501689 39.0999392)",,,,,,,,"Démocratie et tyrannique",,,,,"Asie Mineure|Lesbos|mer Egée",,,,,,,,,,,
+20,Méthymna,,,"POINT(26.1738756 39.3679916)",,,,,,,,Démocratie,,,,,"Asie Mineure|Lesbos|mer Egée",,,,,,,,,,,
+21,Rhodes,,,"POINT(28.0014684 36.1687877)",,,,,,,,,,,,,"Asie Mineure|Rhodes|Mer Egée et mer Médeterannée",,,,,,,,,,,
+22,Samothrace,,,"POINT(25.5163063 40.4800577)",,,,,,,,Démocratie,,,,,"Sporades thraces|Samothrace|Mer Egée",,,,,,,,,,,
+23,Antissa,,,"POINT(26.0190934 39.2916097)",,,,,,,,,,,,,"Asie Mineure|Lesbos|Mer Egée",,,,,,,,,,,
